@@ -25,7 +25,7 @@ python3 -m pip install iptoolbox
 
     <br><br>
     - ### methods
-      - #### method `generate_ip()` </h4>  
+      - #### method `generate_ip()` 
       
           Use `generate_ip` to generate an IP. It will return the created IP to you and add it to the `ip_list` list
 
@@ -37,7 +37,7 @@ python3 -m pip install iptoolbox
 
 
 
-    - ### Examples `RandomIp4` :
+    - ### Examples:
 
 
         - #### simple :
