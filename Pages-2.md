@@ -1,5 +1,6 @@
-# [![install](https://img.shields.io/badge/install-pypi-458b00?style=for-the-badge&logoColor=36454f&labelColor=36454f)](#install)
+[![install](https://img.shields.io/badge/install-pypi-458b00?style=for-the-badge&logoColor=36454f&labelColor=36454f)](#install)
 
+***
 
 [![features](https://img.shields.io/badge/features-458b00?style=for-the-badge&logoColor=36454f&labelColor=36454f)](#features)
 
@@ -10,3 +11,6 @@
 >>> [![methods-generate_ip](https://img.shields.io/badge/methods-generate_ip-458b00?style=for-the-badge&logoColor=36454f&labelColor=36454f)](#method-generate_ip)
 
 >> [![examples](https://img.shields.io/badge/examples-458b00?style=for-the-badge&logoColor=36454f&labelColor=36454f)](#examples)
+
+
+***
