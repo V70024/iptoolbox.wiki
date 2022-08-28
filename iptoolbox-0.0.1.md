@@ -30,8 +30,8 @@ python3 -m pip install iptoolbox==0.0.1
 
 ----
 
-- ### class `RandomIp4()` 
-    > `RandomIp4(country_code: set = "ALL", random_seed=None)`
+- ### class `iptoolbox.RandomIp4()`
+    > `iptoolbox.RandomIp4(country_code: set = "ALL", random_seed=None)`
 
     RandomIp4 class is for creating random IP
     <br>
