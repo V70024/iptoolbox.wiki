@@ -62,8 +62,8 @@ python3 -m pip install iptoolbox==0.0.1
 
         - simple :
             ```
-            import ip2kit
-            r = ip2kit.RandomIp4()
+            import iptoolbox
+            r = iptoolbox.RandomIp4()
             print(r.generate_ip())
             ```
             `139.81.25.43`
@@ -71,8 +71,8 @@ python3 -m pip install iptoolbox==0.0.1
 
         - using with :
             ```
-            import ip2kit
-            with ip2kit.RandomIp4(country_code="IR") as r:
+            import iptoolbox
+            with iptoolbox.RandomIp4(country_code="IR") as r:
                 print(r.generate_ip())
             ```
             `185.8.173.203`
@@ -80,8 +80,8 @@ python3 -m pip install iptoolbox==0.0.1
 
         - using a for loop :
             ```
-            import ip2kit
-            with ip2kit.RandomIp4(country_code="US") as r:
+            import iptoolbox
+            with iptoolbox.RandomIp4(country_code="US") as r:
                 for _ in range(10): 
                     r.generate_ip()
                 print(r.ip_list)
@@ -91,8 +91,8 @@ python3 -m pip install iptoolbox==0.0.1
 
         - using seed :
             ```
-            import ip2kit
-            with ip2kit.RandomIp4(country_code="US", random_seed=24) as r:
+            import iptoolbox
+            with iptoolbox.RandomIp4(country_code="US", random_seed=24) as r:
                 for _ in range(10): 
                     r.generate_ip()
                 print(r.ip_list)
